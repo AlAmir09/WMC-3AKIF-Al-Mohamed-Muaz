@@ -1,0 +1,26 @@
+
+
+.container {
+    /*display: grid;*/
+    /*grid-template-columns: 1fr 2fr; /*= repeat(4, 1fr);*/
+    /*grid-template-rows: 100px 200px 100px;*/
+    /*grid-template-rows: 1fr 2fr 1fr;*/
+    /*gap: 5px;*/
+    /*row-gap: 20px;*/
+    /*column-gap: 10px;*/
+    
+}
+
+
+.foto {
+    background-color: lightblue;
+    border: 2px solid darkblue;
+    padding: 20px;   
+}
+
+
+
+.karte:first-child {
+    /* grid-column: span 2; /* Spans across two columns */
+    /* grid-row: span 2; /* Spans across two rows */
+}
